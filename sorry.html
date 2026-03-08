@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>I'm Sorry ❤️</title>
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    font-family:Arial, sans-serif;
+    text-align:center;
+}
+
+.container{
+    background:white;
+    padding:50px;
+    border-radius:20px;
+    box-shadow:0 15px 30px rgba(0,0,0,0.25);
+}
+
+h1{
+    color:#ff4d6d;
+}
+
+.name{
+    font-size:40px;
+    font-weight:bold;
+    color:#ff2e63;
+    margin-bottom:10px;
+}
+
+p{
+    font-size:18px;
+}
+
+button{
+    margin:10px;
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#yes{
+    background:#ff2e63;
+    color:white;
+    transition:0.3s;
+}
+
+#no{
+    background:#ccc;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>I'm Sorry ❤️</h1>
+
+<div class="name">KASHIFA</div>
+
+<p>
+I never meant to hurt you i always do and i messed up women's day to i am really sorry ma i hole to
+be a better man for you.<br>
+You mean everything to me.<br>
+Please forgive me. ❤️
+</p>
+
+<button id="yes">Yes, I Forgive You</button>
+<button id="no">No</button>
+
+</div>
+
+<script>
+
+let yesButton = document.getElementById("yes");
+let noButton = document.getElementById("no");
+
+let size = 18;
+
+noButton.addEventListener("click", function(){
+    size += 10;
+    yesButton.style.fontSize = size + "px";
+    yesButton.style.padding = (size/2) + "px " + size + "px";
+});
+
+yesButton.addEventListener("click", function(){
+    document.body.innerHTML = "<h1 style='font-family:Arial;color:white;'>Thank you HER_NAME ❤️ I love you so much!</h1>";
+});
+
+</script>
+
+</body>
+</html>
